@@ -1,0 +1,1 @@
+file_path,patient_id,match_key,tumor_type,file_size_bytes,mask_path,mask_size_bytes,has_image,has_mask,is_aligned,slice_count,patient_total_slices,img_size,mask_size,color_mode,has_tumor,is_corrupt,size_match,exclusion_reason,is_usable

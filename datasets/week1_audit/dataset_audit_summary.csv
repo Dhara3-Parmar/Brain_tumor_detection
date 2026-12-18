@@ -1,0 +1,3 @@
+tumor_type,has_tumor,usable_images,unique_patients,total_slices
+LGG (Lower-Grade Glioma),False,2556,110,2556
+LGG (Lower-Grade Glioma),True,1373,110,1373
